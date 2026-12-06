@@ -19,6 +19,8 @@ website:
             text: Live Flows
           - href: headwaters.qmd
             text: Headwaters Snow to Flow
+          - href: san-luis-valley.qmd
+            text: San Luis Valley
       - about.qmd
 
 format:

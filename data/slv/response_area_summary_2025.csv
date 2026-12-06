@@ -1,0 +1,11 @@
+response_area,subdistrict,sustainability_measure,metered_pumping_cdwr_af,net_gw_consumptive_use_af,modeled_depletion_total_af,depletion_rio_grande_af,depletion_conejos_af,depletion_other_af,depletion_other_streams,report_source
+Subdistrict 1 RA,1 (Closed Basin),unconfined aquifer storage,184800,36180,-23,-23,0,0,,RGWCD Subdistrict No. 1 2025 Annual Report (Tables 1.3-1.4)
+Alamosa / La Jara,6,confined aquifer 5-yr average,83500,67945,7644,3340,3797,507,Alamosa River,RGWCD Subdistrict No. 6 2025 Annual Report
+Saguache,5,confined aquifer 5-yr average,36500,20548,820,264,0,556,Saguache Creek 389; San Luis Creek 167,RGWCD Subdistrict No. 5 2025 Annual Report
+Conejos,3,confined aquifer 5-yr average,26600,19306,3294,465,2849,-20,Alamosa River 86; San Antonio River -106,RGWCD Subdistrict No. 3 2025 Annual Report
+Rio Grande Alluvium,2,,18000,8730,1958,1958,0,0,,RGWCD Subdistrict No. 2 2025 Annual Report (Rio Grande Alluvium response area)
+Trinchera,Trinchera,,12500,,,,,,,report not found
+Closed Basin Project,(federal project),,12100,,,,,,,pumps the unconfined aquifer to deliver water to the Rio Grande
+Costilla,,,11000,,,,,,,
+San Luis,4 (San Luis Creek),confined aquifer 5-yr average,10100,7503,694,0,0,694,San Luis Creek 661; Crestone Creek 33,RGWCD Subdistrict No. 4 2025 Annual Report
+Blanca Wildlife Area,,,3900,,,,,,,

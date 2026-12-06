@@ -7,6 +7,8 @@ resources:
   - data/headwaters/*.csv
 ---
 
+*Following the Rio Grande downstream: **Headwaters** → [San Luis Valley](san-luis-valley.qmd) → Taos Gorge (coming) → Middle Rio Grande (coming)*
+
 Most of the water in the upper Rio Grande starts as mountain snow. This page compares the peak snowpack at high-elevation SNOTEL sites, and when it melts, with the water that passed the first river gage below each headwater basin, for water years 1987 through 2026 (each runs October through September). Data run through September 30, 2026.
 
 | Basin | Snowpack (NRCS SNOTEL, average of two sites) | River gage |
@@ -87,3 +89,5 @@ Things to keep in mind:
 
 **Data.** [Every water year (CSV)](data/headwaters/snow_to_flow_water_years.csv) · [Medians and changes (CSV)](data/headwaters/snow_to_flow_summary.csv) · [La Puente annual flow, 1956–2026 (CSV)](data/headwaters/la_puente_wy_flow_1956_2026.csv) · [Melt timing by site and water year (CSV)](data/headwaters/snow_melt_timing_water_years.csv)
 :::
+
+*Downstream: [San Luis Valley: River and Aquifer](san-luis-valley.qmd)*

@@ -1,0 +1,94 @@
+---
+title: "San Luis Valley: River and Aquifer"
+subtitle: "How much water the valley takes from the Rio Grande, how much it pumps from wells, and what that is doing to the aquifer and the river"
+toc: false
+lightbox: true
+resources:
+  - data/slv/*.csv
+---
+
+<!-- Reach series line. Link only pages that are published. -->
+*Following the Rio Grande downstream: [Headwaters](headwaters.qmd) → **San Luis Valley** → Taos Gorge (coming) → Middle Rio Grande (coming)*
+
+I started this project because I was fascinated by all the places on the Rio Grande between Alamosa and Las Cruces where the river runs very low or goes dry. I wanted to know where the water went. Claude Code writes the Python for the charts and pulls the data from the agencies' APIs.
+
+Below Del Norte the Rio Grande leaves the mountains and crosses the San Luis Valley, a broad high basin of farmland at about 7,500 feet, before it enters New Mexico at Lobatos. Farms here draw water two ways: headgates on the Rio Grande and the Conejos take water from the river, and thousands of metered wells pump it from the aquifers beneath the valley. This page puts the two side by side for water years 2022 through 2026, then asks what the pumping is doing to the shallow aquifer and how much of it comes back out of the river.
+
+::: {.callout-note appearance="minimal"}
+**Water year 2025 at a glance**
+
+- **405,000 acre-feet** diverted by the 29 telemetered headgates on the Rio Grande and Conejos
+- **401,000 acre-feet** pumped by about 4,500 metered wells across the valley
+- **−1.42 million acre-feet**: the shallow aquifer's storage in September 2026, relative to 1976, a record low
+:::
+
+## As much water from wells as from the river
+
+::: {.column-page}
+![](images/slv/1_diversions_pumping_aquifer.png){fig-alt="Two panels for water years 2022 to 2026. Top: river diversions at 29 headgates ranged from 346 to 615 thousand acre-feet, while well pumping held between 376 and 449 thousand. Bottom: the shallow aquifer lost storage in every year except 2023, when it gained 52 thousand acre-feet; it lost 72 thousand in 2026."}
+:::
+
+River diversions swing with the river: 615,000 acre-feet in wet 2023, 346,000 in 2026. Pumping holds much steadier, between about 375,000 and 450,000 acre-feet a year, and it runs highest when the river runs low. In 2025 the valley's wells pumped about as much as the 29 mainstem headgates diverted; in 2026 they pumped more.
+
+Over the same five years the shallow aquifer gained ground only once, in wet 2023.
+
+## The shallow aquifer keeps falling
+
+::: {.column-page}
+![](images/slv/2_unconfined_storage_since_1976.png){fig-alt="Line chart of change in unconfined aquifer storage since January 1976. Storage swung within about half a million acre-feet of the 1976 level through 2001, fell about 690 thousand acre-feet in the 2002 drought, and has stayed between about 0.8 and 1.4 million acre-feet below 1976 since. September 2026 is a record low at minus 1,421,487 acre-feet. A dashed line marks the 2031 goal at about minus 0.56 million."}
+:::
+
+Engineers for the Rio Grande Water Conservation District have tracked the shallow (unconfined) aquifer under the north-central valley every month since 1976. Through the 1980s and 1990s it rose and fell with wet and dry years, sometimes back above the 1976 level. The 2002 drought took about 690,000 acre-feet out of it in two years, and it has not come back. In September 2026 it reached its lowest point on record, 1,421,487 acre-feet below 1976.
+
+The state requires the aquifer to recover to a sustainable level. As reported by the Alamosa Citizen, that means regaining 864,011 acre-feet by 2031, about 173,000 acre-feet a year. The best five-year gain on record, during the wet run of 1981 to 1986, was about 549,000.
+
+## Not all pumping takes water from the river
+
+::: {.column-page}
+![](images/slv/3_response_areas_map.png){fig-alt="Map of the San Luis Valley's groundwater response areas with metered wells sized by 2025 pumping. The Closed Basin north of the Rio Grande has by far the most pumping but almost no modeled depletion of the river. Alamosa–La Jara and Conejos, south of the river, are shaded darkest, with 7,100 and 3,300 acre-feet of modeled depletion of the Rio Grande and Conejos. A table lists pumping, net consumption and river depletion for six subdistricts."}
+:::
+
+Whether a well takes water from the river depends on where it sits. The state's groundwater model divides the valley into response areas, and each has a subdistrict that must replace the river water its wells deplete. In 2025:
+
+- **The Closed Basin** (Subdistrict 1), north of the Rio Grande, pumped about 185,000 acre-feet, nearly half the valley's total, yet the model shows almost no effect on the river. The basin drains to the San Luis Lakes rather than the Rio Grande, and canal recharge offsets much of the pumping. The cost lands on the shallow aquifer instead.
+- **Alamosa–La Jara** (Subdistrict 6) and **Conejos** (Subdistrict 3), south of the river, depleted the Rio Grande and Conejos by about 10,000 acre-feet between them.
+- **The Rio Grande alluvium** (Subdistrict 2) pumped the least of the major areas, but the largest share of its consumption, about 22%, comes out of the river.
+
+| Response area (subdistrict) | Pumped | Net consumed | Rio Grande + Conejos depletion | Share |
+|---|--:|--:|--:|--:|
+| Closed Basin (1) | 184,800 | 36,200 | about 0 | 0% |
+| Alamosa–La Jara (6) | 83,500 | 67,900 | 7,100 | 11% |
+| Saguache (5) | 36,500 | 20,500 | 300 | 1% |
+| Conejos (3) | 26,600 | 19,300 | 3,300 | 17% |
+| Rio Grande alluvium (2) | 18,000 | 8,700 | 2,000 | 22% |
+| San Luis Creek (4) | 10,100 | 7,500 | 0 | 0% |
+
+: 2025, acre-feet. Pumped: all metered wells in the area. Net consumed: the subdistrict wells' consumptive use minus recharge credit. Depletion: modeled.
+
+## What this shows, and what it doesn't
+
+The valley now pumps about as much groundwater as its main headgates divert from the river, and pumping rises when the river falls. The shallow aquifer under the Closed Basin carries most of that pumping and is at a record low. Only part of the valley's pumping reaches the Rio Grande, but where it does, mostly south of the river, it takes about 10,000 to 12,000 acre-feet a year that subdistricts must replace.
+
+Things to keep in mind:
+
+- **The three measures in the first chart cover different areas and slightly different years.** Diversions are the mainstem headgates only, October–September. Pumping is every metered well in the valley, by CDWR's annual well record. Storage covers the north-central valley study area, September to September. They are not a water budget.
+- **The aquifer chart is the shallow aquifer only.** The deeper confined aquifer is tracked differently, by five-year pumping averages and artesian pressure, so it isn't on that chart. It is in the table: Alamosa–La Jara, Conejos, Saguache and San Luis Creek are held to confined-aquifer sustainability standards.
+- **River depletions are model estimates,** from the state's groundwater model, for each subdistrict's own wells. They are not measured.
+- **Storage changes for many reasons.** Canal recharge, rain, natural inflow and the Closed Basin Project's own pumping all move the shallow aquifer, so these charts don't show how much of the decline is due to farm wells alone.
+- **2026 is provisional.** One well in water district 25 reports 10,820 acre-feet, several times any other well, and is likely a data error.
+
+::: {.callout-note collapse="true"}
+## Methods and data
+
+**River diversions.** Colorado Division of Water Resources (CDWR) diversion records, "Total (Diversion)" water class, for the 29 headgates with real-time telemetry on the Rio Grande below the Del Norte gage and the Conejos below the Mogote gage, above Lobatos (water districts 20 and 22). These are the headgates on the [Live Flows](river-schematic.html) page's San Luis Valley card. Smaller headgates that report only daily, ditches above Del Norte, and tributaries are not included. Water years run October to September. Records are approved through water year 2025; part of 2026 is provisional.
+
+**Well pumping.** CDWR annual well records ("Total (Diversion)") for every metered well in Water Division 3 with records since 2016, about 4,300–4,500 wells a year. Well records end October 31. Pumping by response area places each well in an area by its CDWR coordinates; the totals match the subdistricts' own reported figures within about 1% for Subdistricts 1 and 3.
+
+**Unconfined aquifer storage.** Monthly change in storage since January 1976, calculated by Davis Engineering Service for the Rio Grande Water Conservation District (Subdistrict No. 1 2025 Annual Report, Appendix E), through January 2026. September 2026 is as reported by the Alamosa Citizen (October 20, 2026). The 2031 goal line is that reading plus the 864,011 acre-feet the Alamosa Citizen reports must be recovered; it is arithmetic, not an official target level.
+
+**Response areas and depletions.** Response-area boundaries from the Rio Grande Decision Support System groundwater model (CDSS, May 2025). Net groundwater consumptive use and modeled net stream depletions for the 2025 plan year (May 2025–April 2026) from the 2025 annual reports of RGWCD Subdistricts 1 through 6. No published report was found for the Trinchera subdistrict, Costilla or the Blanca Wildlife Area.
+
+**Data.** [Diversions, pumping and storage by water year (CSV)](data/slv/slv_water_use_wy2022_2026.csv) · [Unconfined storage, monthly since 1976 (CSV)](data/slv/unconfined_storage_monthly_1976_2026.csv) · [Response-area summary, 2025 (CSV)](data/slv/response_area_summary_2025.csv) · [Metered well pumping, 2025 (CSV)](data/slv/wells_pumping_2025.csv)
+:::
+
+*Upstream: [Headwaters: Snow to Flow](headwaters.qmd)*
