@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
     "objectID": "headwaters.html",
     "href": "headwaters.html",
     "title": "Headwaters: Snow to Flow",
@@ -75,12 +82,5 @@
     "title": "San Luis Valley: River and Aquifer",
     "section": "What this shows, and what it doesn’t",
     "text": "What this shows, and what it doesn’t\nThe valley now pumps about as much groundwater as its main headgates divert from the river, and pumping rises when the river falls. The shallow aquifer under the Closed Basin carries most of that pumping and is at a record low. Only part of the valley’s pumping reaches the Rio Grande, but where it does, mostly south of the river, it takes about 10,000 to 12,000 acre-feet a year that subdistricts must replace.\nThings to keep in mind:\n\nThe three measures in the first chart cover different areas and slightly different years. Diversions are the mainstem headgates only, October–September. Pumping is every metered well in the valley, by CDWR’s annual well record. Storage covers the north-central valley study area, September to September. They are not a water budget.\nThe aquifer chart is the shallow aquifer only. The deeper confined aquifer is tracked differently, by five-year pumping averages and artesian pressure, so it isn’t on that chart. It is in the table: Alamosa–La Jara, Conejos, Saguache and San Luis Creek are held to confined-aquifer sustainability standards.\nRiver depletions are model estimates, from the state’s groundwater model, for each subdistrict’s own wells. They are not measured.\nStorage changes for many reasons. Canal recharge, rain, natural inflow and the Closed Basin Project’s own pumping all move the shallow aquifer, so these charts don’t show how much of the decline is due to farm wells alone.\n2026 is provisional. One well in water district 25 reports 10,820 acre-feet, several times any other well, and is likely a data error.\n\n\n\n\n\n\n\nNoteMethods and data\n\n\n\n\n\nRiver diversions. Colorado Division of Water Resources (CDWR) diversion records, “Total (Diversion)” water class, for the 29 headgates with real-time telemetry on the Rio Grande below the Del Norte gage and the Conejos below the Mogote gage, above Lobatos (water districts 20 and 22). These are the headgates on the Live Flows page’s San Luis Valley card. Smaller headgates that report only daily, ditches above Del Norte, and tributaries are not included. Water years run October to September. Records are approved through water year 2025; part of 2026 is provisional.\nWell pumping. CDWR annual well records (“Total (Diversion)”) for every metered well in Water Division 3 with records since 2016, about 4,300–4,500 wells a year. Well records end October 31. Pumping by response area places each well in an area by its CDWR coordinates; the totals match the subdistricts’ own reported figures within about 1% for Subdistricts 1 and 3.\nUnconfined aquifer storage. Monthly change in storage since January 1976, calculated by Davis Engineering Service for the Rio Grande Water Conservation District (Subdistrict No. 1 2025 Annual Report, Appendix E), through January 2026. September 2026 is as reported by the Alamosa Citizen (October 20, 2026). The 2031 goal line is that reading plus the 864,011 acre-feet the Alamosa Citizen reports must be recovered; it is arithmetic, not an official target level.\nResponse areas and depletions. Response-area boundaries from the Rio Grande Decision Support System groundwater model (CDSS, May 2025). Net groundwater consumptive use and modeled net stream depletions for the 2025 plan year (May 2025–April 2026) from the 2025 annual reports of RGWCD Subdistricts 1 through 6. No published report was found for the Trinchera subdistrict, Costilla or the Blanca Wildlife Area.\nData. Diversions, pumping and storage by water year (CSV) · Unconfined storage, monthly since 1976 (CSV) · Response-area summary, 2025 (CSV) · Metered well pumping, 2025 (CSV)\n\n\n\nUpstream: Headwaters: Snow to Flow"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
   }
 ]
