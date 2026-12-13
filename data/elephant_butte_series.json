@@ -1,8 +1,4 @@
 {
-  "2026-10-28": {
-    "delta_storage_af": 6517.0,
-    "evaporation_af": 9.38
-  },
   "2026-10-29": {
     "delta_storage_af": 7348.0,
     "evaporation_af": 3.27
@@ -177,6 +173,10 @@
   },
   "2026-12-11": {
     "delta_storage_af": 6670.0,
+    "evaporation_af": null
+  },
+  "2026-12-12": {
+    "delta_storage_af": 4672.0,
     "evaporation_af": null
   }
 }
