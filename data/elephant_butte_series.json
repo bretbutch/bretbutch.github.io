@@ -157,26 +157,26 @@
   },
   "2026-12-12": {
     "delta_storage_af": 4672.0,
-    "evaporation_af": 80.01
+    "evaporation_af": 46.67
   },
   "2026-12-13": {
     "delta_storage_af": 5736.0,
-    "evaporation_af": 107.48
+    "evaporation_af": 53.74
   },
   "2026-12-14": {
     "delta_storage_af": 4041.0,
-    "evaporation_af": 216.07
+    "evaporation_af": 33.76
   },
   "2026-12-15": {
     "delta_storage_af": 5459.0,
-    "evaporation_af": 564.34
+    "evaporation_af": 34.0
   },
   "2026-12-16": {
     "delta_storage_af": 4325.0,
-    "evaporation_af": 3298.93
+    "evaporation_af": 41.07
   },
   "2026-12-17": {
     "delta_storage_af": 5664.0,
-    "evaporation_af": null
+    "evaporation_af": 34.61
   }
 }
