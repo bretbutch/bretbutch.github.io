@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-29T00:06:59.677229+00:00",
+  "generated_at": "2026-12-29T00:25:34.244716+00:00",
   "mrgcd": {
     "mrgcd_total": {
-      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=195&device_id=2&site=195&device=2&data_start=2026-12-26+17%3A07%3A03&data_end=2026-12-28+17%3A07%3A03&range=2&time_zone=US%2FMountain",
+      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=195&device_id=2&site=195&device=2&data_start=2026-12-26+17%3A25%3A37&data_end=2026-12-28+17%3A25%3A37&range=2&time_zone=US%2FMountain",
       "site_id": 195,
       "device_id": 2
     },
     "cochiti": {
-      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=198&device_id=2&site=198&device=2&data_start=2026-12-26+17%3A07%3A03&data_end=2026-12-28+17%3A07%3A03&range=2&time_zone=US%2FMountain",
+      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=198&device_id=2&site=198&device=2&data_start=2026-12-26+17%3A25%3A37&data_end=2026-12-28+17%3A25%3A37&range=2&time_zone=US%2FMountain",
       "site_id": 198,
       "device_id": 2
     },
     "angostura": {
-      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=77&device_id=3&site=77&device=3&data_start=2026-12-26+17%3A07%3A03&data_end=2026-12-28+17%3A07%3A03&range=2&time_zone=US%2FMountain",
+      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=77&device_id=3&site=77&device=3&data_start=2026-12-26+17%3A25%3A37&data_end=2026-12-28+17%3A25%3A37&range=2&time_zone=US%2FMountain",
       "site_id": 77,
       "device_id": 3
     },
     "isleta": {
-      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=197&device_id=2&site=197&device=2&data_start=2026-12-26+17%3A07%3A03&data_end=2026-12-28+17%3A07%3A03&range=2&time_zone=US%2FMountain",
+      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=197&device_id=2&site=197&device=2&data_start=2026-12-26+17%3A25%3A37&data_end=2026-12-28+17%3A25%3A37&range=2&time_zone=US%2FMountain",
       "site_id": 197,
       "device_id": 2
     },
     "san_acacia": {
-      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=131&device_id=3&site=131&device=3&data_start=2026-12-26+17%3A07%3A03&data_end=2026-12-28+17%3A07%3A03&range=2&time_zone=US%2FMountain",
+      "error": "404 Client Error: Not Found for url: https://mrgcd.onerain.com/export/flot/?method=sensorDetails&site_id=131&device_id=3&site=131&device=3&data_start=2026-12-26+17%3A25%3A37&data_end=2026-12-28+17%3A25%3A37&range=2&time_zone=US%2FMountain",
       "site_id": 131,
       "device_id": 3
     }
   },
   "usgs": {
     "embudo": {
-      "value": 715.0,
+      "value": 710.0,
       "units": "cfs",
-      "timestamp": "2026-12-28T23:00:00+00:00",
-      "age_hours": 1.12,
+      "timestamp": "2026-12-29T00:00:00+00:00",
+      "age_hours": 0.43,
       "approval_status": "Provisional",
       "site": "08279500"
     },
@@ -40,23 +40,23 @@
       "value": 1510.0,
       "units": "cfs",
       "timestamp": "2026-12-28T23:15:00+00:00",
-      "age_hours": 0.87,
+      "age_hours": 1.18,
       "approval_status": "Provisional",
       "site": "08287000"
     },
     "chama_chamita": {
-      "value": 1390.0,
+      "value": 1400.0,
       "units": "cfs",
-      "timestamp": "2026-12-28T23:00:00+00:00",
-      "age_hours": 1.12,
+      "timestamp": "2026-12-29T00:00:00+00:00",
+      "age_hours": 0.43,
       "approval_status": "Provisional",
       "site": "08290000"
     },
     "otowi": {
-      "value": 2140.0,
+      "value": 2180.0,
       "units": "cfs",
-      "timestamp": "2026-12-28T23:00:00+00:00",
-      "age_hours": 1.12,
+      "timestamp": "2026-12-29T00:00:00+00:00",
+      "age_hours": 0.43,
       "approval_status": "Provisional",
       "site": "08313000"
     },
@@ -64,15 +64,15 @@
       "value": 2130.0,
       "units": "cfs",
       "timestamp": "2026-12-28T23:15:00+00:00",
-      "age_hours": 0.87,
+      "age_hours": 1.18,
       "approval_status": "Provisional",
       "site": "08330000"
     },
     "isleta_lakes": {
-      "value": 1900.0,
+      "value": 1850.0,
       "units": "cfs",
-      "timestamp": "2026-12-28T23:00:00+00:00",
-      "age_hours": 1.12,
+      "timestamp": "2026-12-29T00:00:00+00:00",
+      "age_hours": 0.43,
       "approval_status": "Provisional",
       "site": "08330875"
     },
@@ -80,7 +80,7 @@
       "value": 2230.0,
       "units": "cfs",
       "timestamp": "2026-12-28T23:45:00+00:00",
-      "age_hours": 0.37,
+      "age_hours": 0.68,
       "approval_status": "Provisional",
       "site": "08354900"
     },
@@ -88,7 +88,7 @@
       "value": 2190.0,
       "units": "cfs",
       "timestamp": "2026-12-28T23:45:00+00:00",
-      "age_hours": 0.37,
+      "age_hours": 0.68,
       "approval_status": "Provisional",
       "site": "08358400"
     },
@@ -96,7 +96,7 @@
       "value": 181.0,
       "units": "cfs",
       "timestamp": "2026-12-28T23:15:00+00:00",
-      "age_hours": 0.87,
+      "age_hours": 1.18,
       "approval_status": "Provisional",
       "site": "08358300"
     },
@@ -104,7 +104,7 @@
       "value": 2250.0,
       "units": "cfs",
       "timestamp": "2026-12-28T23:15:00+00:00",
-      "age_hours": 0.87,
+      "age_hours": 1.18,
       "approval_status": "Provisional",
       "site": "08317400"
     },
@@ -120,7 +120,7 @@
       "value": 0.06,
       "units": "cfs",
       "timestamp": "2026-12-28T23:45:00+00:00",
-      "age_hours": 0.37,
+      "age_hours": 0.68,
       "approval_status": "Provisional",
       "site": "08317950"
     },
@@ -128,15 +128,15 @@
       "value": 44.3,
       "units": "cfs",
       "timestamp": "2026-12-28T23:45:00+00:00",
-      "age_hours": 0.37,
+      "age_hours": 0.68,
       "approval_status": "Provisional",
       "site": "08328950"
     },
     "rio_puerco": {
-      "value": 3.35,
+      "value": 2.75,
       "units": "cfs",
-      "timestamp": "2026-12-28T23:00:00+00:00",
-      "age_hours": 1.12,
+      "timestamp": "2026-12-29T00:00:00+00:00",
+      "age_hours": 0.43,
       "approval_status": "Provisional",
       "site": "08353000"
     }
@@ -146,7 +146,7 @@
       "value": 755.0,
       "units": "cfs",
       "timestamp": "2026-12-28T16:45:00-07:00",
-      "age_hours": 0.37,
+      "age_hours": 0.68,
       "stale": false,
       "later_readings_blank": false,
       "latest_reading_timestamp": "2026-12-28T16:45:00-07:00",
@@ -154,13 +154,13 @@
       "abbrev": "RIODELCO"
     },
     "mogote": {
-      "value": 86.0,
+      "value": 70.0,
       "units": "cfs",
-      "timestamp": "2026-12-28T16:15:00-07:00",
-      "age_hours": 0.87,
+      "timestamp": "2026-12-28T17:15:00-07:00",
+      "age_hours": 0.18,
       "stale": false,
       "later_readings_blank": false,
-      "latest_reading_timestamp": "2026-12-28T16:15:00-07:00",
+      "latest_reading_timestamp": "2026-12-28T17:15:00-07:00",
       "latest_reading_flag": "Ice",
       "abbrev": "CONMOGCO"
     },
@@ -168,7 +168,7 @@
       "value": 2470.0,
       "units": "cfs",
       "timestamp": "2026-12-28T16:30:00-07:00",
-      "age_hours": 0.62,
+      "age_hours": 0.93,
       "stale": false,
       "later_readings_blank": false,
       "latest_reading_timestamp": "2026-12-28T16:30:00-07:00",
@@ -186,7 +186,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-11-19T10:00:00-07:00",
-        "age_hours": 943.12,
+        "age_hours": 943.43,
         "stale": true
       },
       {
@@ -196,19 +196,19 @@
         "value": 9.27,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
         "abbrev": "2000575A",
         "name": "CHICAGO D",
         "water_district": 20,
-        "value": 2.63,
+        "value": 2.47,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -219,7 +219,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T17:00:00-07:00",
-        "age_hours": 0.12,
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -229,8 +229,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -240,8 +240,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T17:00:00-07:00",
-        "age_hours": 0.12,
+        "timestamp": "2026-12-28T17:15:00-07:00",
+        "age_hours": 0.18,
         "stale": false
       },
       {
@@ -251,8 +251,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -263,7 +263,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -273,8 +273,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -284,8 +284,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -296,7 +296,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T17:00:00-07:00",
-        "age_hours": 0.12,
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -306,8 +306,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -317,8 +317,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -328,8 +328,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:15:00-07:00",
-        "age_hours": 0.87,
+        "timestamp": "2026-12-28T17:15:00-07:00",
+        "age_hours": 0.18,
         "stale": false
       },
       {
@@ -339,8 +339,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -351,7 +351,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -362,7 +362,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -372,8 +372,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:00:00-07:00",
-        "age_hours": 1.12,
+        "timestamp": "2026-12-28T17:00:00-07:00",
+        "age_hours": 0.43,
         "stale": false
       },
       {
@@ -384,7 +384,7 @@
         "units": "cfs",
         "parameter": "DISCHRG2",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -395,7 +395,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:45:00-07:00",
-        "age_hours": 0.37,
+        "age_hours": 0.68,
         "stale": false
       },
       {
@@ -405,8 +405,8 @@
         "value": null,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T16:15:00-07:00",
-        "age_hours": 0.87,
+        "timestamp": "2026-12-28T17:15:00-07:00",
+        "age_hours": 0.18,
         "stale": false
       },
       {
@@ -416,8 +416,8 @@
         "value": 0.0,
         "units": "cfs",
         "parameter": "DISCHRG",
-        "timestamp": "2026-12-28T17:00:00-07:00",
-        "age_hours": 0.12,
+        "timestamp": "2026-12-28T17:15:00-07:00",
+        "age_hours": 0.18,
         "stale": false
       },
       {
@@ -428,7 +428,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -439,7 +439,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -450,7 +450,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -461,7 +461,7 @@
         "units": "cfs",
         "parameter": "DISCHRG2",
         "timestamp": "2026-12-25T13:45:00-07:00",
-        "age_hours": 75.37,
+        "age_hours": 75.68,
         "stale": true
       },
       {
@@ -472,7 +472,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:45:00-07:00",
-        "age_hours": 0.37,
+        "age_hours": 0.68,
         "stale": false
       },
       {
@@ -483,7 +483,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       },
       {
@@ -494,7 +494,7 @@
         "units": "cfs",
         "parameter": "DISCHRG",
         "timestamp": "2026-12-28T16:30:00-07:00",
-        "age_hours": 0.62,
+        "age_hours": 0.93,
         "stale": false
       }
     ]
